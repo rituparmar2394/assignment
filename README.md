@@ -1,9 +1,10 @@
-Remove this text and add your reflections.
-See the Assessment Brief for further details.
-Part 3 requires you to briefly reflect on your experiences working on this assessment,
-making use of your reflective journal to write a report to identify any strengths/weaknesses
-of your approach to your coding tasks. This reflection should be entered in the README.md
-file. Some aspects of your process that you could consider: What was easy or hard?, Why?,
-Strengths and weaknesses of your approach, Possible improvements or alternative
-approaches. (Maximum 500 words.)
-(maximum 500 words)
+For this assignment I started with part 1, after reading through the assignment specification it appeared to be just statements, loop and slicing the data which sounds straightforward, however the specification mentions some restrictions that I cannot use any external or internal Python library for this part. This restriction made it so much harder to navigate, by the end of this assignment I realised part 1 of the assignment was more difficult for me than part 2 of the assignment. I faced challenges in part when I was unable to use any library, therefore I have gone back to check the lectures to see what we have done previously and also to check from the data reference provided in the lecture. For part 2 we were asked to use the NumPy/SciPy, Pandas, and Matplotlib/Seaborn which made the Python coding much easier and more readable for the second part. I have enjoyed doing part 2 more than part 1 because recently I have done an assignment submission for the statistical inference module and after this I was able to relate more with part 2 which made it feel easier. I explored the data with many plots and identified a trend worldwide based on entity. I wanted to explore more of this combined data set via the region which I attempted as well for testing purposes but to do this well either I had to add one more column named region in the data set or else I have to create another list and assign the region from that list to the dataset. This felt a little complex for me so I did not explore that part, and will set this thought aside for future analysis of this dataset. In terms of taking a different approach to this assignment, if I had to start this again, I would start with part 2 first which would give me the confidence as I think I am better at exploring and analysing the data, then I would have continued on to part 1. Taking this approach, I wouldn’t feel as though I am not sure how to write code to achieve what I’m trying to do. In my view, part2 would have given me a kick start and then part 1 would have been done easily.
+
+Overall, it was a great experience to do this assignment as it shows how many things are possible with Python and all the libraries available within Python. The data analysis becomes much easier when we understand the approach to our data analysis and the question to be proven or disproved.
+
+
+
+
+
+
+
